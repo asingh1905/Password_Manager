@@ -1,5 +1,7 @@
 # Local Password Vault
 
+> **Concept:** An offline Python/Tkinter desktop password vault rebuilt from a plaintext CSV prototype using PBKDF2-HMAC-SHA256 key derivation, Fernet encryption, a secrets-based generator, and auto-clearing clipboard.
+
 A small desktop password manager built with Python, Tkinter and `ttkbootstrap`.
 
 I started this project while learning GUI programming. The first version generated passwords and saved them to a plaintext `Passwords.csv` file. Plaintext storage was not something I wanted to keep, so I rebuilt it as a local encrypted vault: one master password unlocks the app, all saved entries are encrypted on disk, and password generation now uses Python's `secrets` module instead of `random`.
